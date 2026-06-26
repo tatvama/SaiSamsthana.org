@@ -51,7 +51,7 @@ export function Footer() {
 
           {/* Explore */}
           <div className="lg:col-span-2">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-saffron-400">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] !text-gold-300">
               Explore
             </h3>
             <ul className="mt-5 space-y-3 text-sm">
@@ -71,7 +71,7 @@ export function Footer() {
 
           {/* Seva */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-saffron-400">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] !text-gold-300">
               Our Seva
             </h3>
             <ul className="mt-5 space-y-3 text-sm">
@@ -88,7 +88,7 @@ export function Footer() {
               ))}
             </ul>
 
-            <h3 className="mt-8 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] text-saffron-400">
+            <h3 className="mt-8 flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] !text-gold-300">
               <Clock className="h-4 w-4" /> Aarti Timings
             </h3>
             <ul className="mt-4 space-y-1.5 text-[0.82rem]">
@@ -103,7 +103,7 @@ export function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] text-saffron-400">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.18em] !text-gold-300">
               Reach Us
             </h3>
             <ul className="mt-5 space-y-4 text-sm">

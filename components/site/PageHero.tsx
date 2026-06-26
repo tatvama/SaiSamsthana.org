@@ -21,7 +21,7 @@ export function PageHero({
         className="absolute -right-24 -top-10 h-80 w-80 text-saffron-300/40"
         spin
       />
-      <MandalaRing className="absolute -bottom-32 -left-24 h-72 w-72 text-gold-400/30" />
+      <MandalaRing className="absolute -bottom-32 -left-24 h-72 w-72 text-gold-400/30" spin />
       <Om className="absolute right-10 top-28 hidden text-7xl text-maroon-700/5 md:block" />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 text-center sm:px-8 lg:px-12">

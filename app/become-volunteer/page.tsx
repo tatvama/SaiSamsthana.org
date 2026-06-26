@@ -111,7 +111,7 @@ export default function BecomeVolunteerPage() {
 
       {/* How it works */}
       <section className="relative overflow-hidden bg-cream py-20 md:py-28">
-        <MandalaRing className="absolute -left-24 top-10 h-72 w-72 text-saffron-300/25" />
+        <MandalaRing className="absolute -left-24 top-10 h-72 w-72 text-saffron-300/25" spin />
         <Container>
           <div className="grid items-start gap-14 lg:grid-cols-12">
             <Reveal className="lg:col-span-5">
@@ -157,7 +157,7 @@ export default function BecomeVolunteerPage() {
       {/* Why volunteer — maroon band */}
       <section className="relative overflow-hidden bg-gradient-to-br from-maroon-800 to-maroon-900 py-20 md:py-28">
         <MandalaRing className="absolute -right-20 -top-16 h-72 w-72 text-gold-400/20" spin />
-        <MandalaRing className="absolute -bottom-24 -left-16 h-72 w-72 text-saffron-300/15" />
+        <MandalaRing className="absolute -bottom-24 -left-16 h-72 w-72 text-saffron-300/15" spin />
         <Container>
           <Reveal className="mx-auto max-w-2xl text-center">
             <LotusMark className="mx-auto h-8 w-14 text-gold-400" />

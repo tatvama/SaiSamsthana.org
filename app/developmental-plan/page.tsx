@@ -58,7 +58,7 @@ export default function DevelopmentalPlanPage() {
       {/* Successfully Completed — highlight band */}
       <section className="relative overflow-hidden bg-gradient-to-br from-maroon-800 to-maroon-900 py-20 md:py-28">
         <MandalaRing className="absolute -right-24 -top-16 h-80 w-80 text-gold-400/15" spin />
-        <MandalaRing className="absolute -bottom-28 -left-20 h-72 w-72 text-saffron-300/10" />
+        <MandalaRing className="absolute -bottom-28 -left-20 h-72 w-72 text-saffron-300/10" spin />
         <Container>
           <Reveal>
             <div className="relative mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-gold-400/30 bg-white/[0.06] p-8 backdrop-blur sm:p-12">
