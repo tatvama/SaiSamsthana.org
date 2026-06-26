@@ -140,7 +140,7 @@ export default function AboutUsPage() {
           className="absolute -right-20 -top-16 h-72 w-72 text-gold-400/20"
           spin
         />
-        <MandalaRing className="absolute -bottom-24 -left-16 h-72 w-72 text-saffron-300/15" />
+        <MandalaRing className="absolute -bottom-24 -left-16 h-72 w-72 text-saffron-300/15" spin />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <Reveal className="mx-auto mb-12 max-w-2xl text-center">
             <LotusMark className="mx-auto h-7 w-12 text-gold-400" />
@@ -233,7 +233,7 @@ export default function AboutUsPage() {
 
       {/* Core Values */}
       <section className="relative overflow-hidden bg-cream py-20 md:py-28">
-        <MandalaRing className="absolute -left-24 top-10 h-72 w-72 text-saffron-300/15" />
+        <MandalaRing className="absolute -left-24 top-10 h-72 w-72 text-saffron-300/15" spin />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <SectionHeading
             eyebrow="What Guides Us"

@@ -4,6 +4,7 @@ import { ArrowRight, Heart, Quote, Sparkles } from "lucide-react";
 import { PageHero } from "@/components/site/PageHero";
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { TimelineRail } from "@/components/ui/TimelineRail";
 import {
   CornerFlourish,
   LotusDivider,
@@ -95,10 +96,7 @@ export default function GurujiPage() {
 
           <div className="relative mx-auto mt-16 max-w-3xl">
             {/* Central timeline rail */}
-            <span
-              aria-hidden="true"
-              className="absolute left-[14px] top-2 hidden h-full w-px bg-gradient-to-b from-saffron-400 via-gold-400/60 to-transparent sm:block"
-            />
+            <TimelineRail />
 
             <div className="space-y-12">
               {rest.map((s, i) => (
@@ -192,7 +190,7 @@ export default function GurujiPage() {
           className="absolute -right-16 -top-16 h-72 w-72 text-gold-400/15"
           spin
         />
-        <MandalaRing className="absolute -bottom-24 -left-16 h-72 w-72 text-saffron-300/10" />
+        <MandalaRing className="absolute -bottom-24 -left-16 h-72 w-72 text-saffron-300/10" spin />
         <div className="relative mx-auto max-w-3xl px-5 text-center text-cream-100 sm:px-8">
           <Reveal>
             <Quote className="mx-auto h-10 w-10 text-gold-300" />
